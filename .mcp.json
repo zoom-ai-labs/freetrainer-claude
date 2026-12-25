@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "freetrainer": {
+      "type": "http",
+      "url": "https://api.free-trainer.app/mcp"
+    }
+  }
+}

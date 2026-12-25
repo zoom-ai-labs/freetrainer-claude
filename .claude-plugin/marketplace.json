@@ -1,0 +1,14 @@
+{
+  "name": "freetrainer",
+  "description": "FreeTrainer's plugin for Claude: freediving routines saved to your FreeTrainer account.",
+  "owner": {
+    "name": "zoom-ai-labs"
+  },
+  "plugins": [
+    {
+      "name": "freetrainer",
+      "source": "./",
+      "description": "Write freediving training described in your own words as FreeTrainer routines, checked against the app's rules and saved after you agree."
+    }
+  ]
+}
