@@ -1,7 +1,7 @@
 {
   "name": "freetrainer",
   "displayName": "FreeTrainer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Write freediving training described in your own words as FreeTrainer routines: Claude reads the routine format, checks the routine against the app's rules and saves it to your FreeTrainer account after you agree.",
   "author": {
     "name": "zoom-ai-labs",

@@ -2,7 +2,7 @@
 
 Write freediving training described in your own words as FreeTrainer (https://free-trainer.app/) routines. Claude reads FreeTrainer's routine format, checks the routine against the app's own rules, shows it to you with its expected time and safety notes, and saves it to your FreeTrainer account after you agree. The routine then shows up in the app and syncs to your watch.
 
-Version 0.1.0.
+Version 0.1.1.
 
 ## What's inside
 
