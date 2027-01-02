@@ -2,7 +2,7 @@
   "name": "freetrainer",
   "description": "FreeTrainer's plugin for Claude: freediving routines saved to your FreeTrainer account.",
   "owner": {
-    "name": "zoom-ai-labs"
+    "name": "salpa-dev"
   },
   "plugins": [
     {

@@ -1,14 +1,14 @@
 {
   "name": "freetrainer",
   "displayName": "FreeTrainer",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Write freediving training described in your own words as FreeTrainer routines: Claude reads the routine format, checks the routine against the app's rules and saves it to your FreeTrainer account after you agree.",
   "author": {
-    "name": "zoom-ai-labs",
+    "name": "salpa-dev",
     "url": "https://free-trainer.app/"
   },
   "homepage": "https://free-trainer.app/",
-  "repository": "https://github.com/zoom-ai-labs/freetrainer-claude",
+  "repository": "https://github.com/salpa-dev/freetrainer-claude",
   "documentationUrl": "https://free-trainer.app/guide/#ai-assistants",
   "supportUrl": "https://free-trainer.app/support/",
   "privacyPolicyUrl": "https://free-trainer.app/privacy/#ai-assistants",
